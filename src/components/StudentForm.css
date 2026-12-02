@@ -1,0 +1,125 @@
+
+.form-section {
+  position: relative;
+  background: #ffffff;
+  padding: 30px;
+  border: 1px solid #e9ecf4;
+  border-radius: 18px;
+  margin-bottom: 28px;
+  box-shadow: 0 8px 30px rgba(31, 42, 77, 0.045);
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.section-heading h3 {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #172033;
+  margin-bottom: 7px;
+}
+
+.section-heading p {
+  font-size: 13px;
+  color: #8991a3;
+  line-height: 1.6;
+}
+
+.student-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  align-items: center;
+  gap: 14px;
+}
+
+.student-form input,
+.student-form select {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #e3e7f0;
+  border-radius: 10px;
+  outline: none;
+  background: #fafbfe;
+  color: #172033;
+  font-size: 13px;
+  font-weight: 500;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.student-form input::placeholder {
+  color: #a0a7b6;
+}
+
+.student-form input:hover,
+.student-form select:hover {
+  border-color: #c9c5ff;
+  background: #ffffff;
+}
+
+.student-form input:focus,
+.student-form select:focus {
+  border-color: #6259e8;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(98, 89, 232, 0.11);
+}
+
+.student-form button {
+  min-height: 46px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7168f1, #5147d5);
+  color: #ffffff;
+  padding: 13px 21px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 5px 13px rgba(98, 89, 232, 0.22);
+  transition: transform 0.2s ease, box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.student-form button:hover {
+  background: linear-gradient(135deg, #6259e8, #453bc2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(98, 89, 232, 0.3);
+}
+
+.student-form button:active {
+  transform: translateY(0);
+}
+
+.student-form button:focus-visible {
+  outline: 3px solid rgba(98, 89, 232, 0.3);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .student-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .student-form button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 550px) {
+  .form-section {
+    padding: 21px;
+    border-radius: 14px;
+  }
+
+  .student-form {
+    grid-template-columns: 1fr;
+  }
+
+  .student-form input,
+  .student-form select,
+  .student-form button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,198 @@
+
+.list-section {
+  background: #ffffff;
+  border: 1px solid #e9ecf4;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 8px 30px rgba(31, 42, 77, 0.045);
+  overflow: hidden;
+}
+
+.list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 26px;
+}
+
+.list-header h3 {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: #172033;
+  margin-bottom: 7px;
+}
+
+.list-header p {
+  font-size: 13px;
+  color: #8991a3;
+  line-height: 1.6;
+}
+
+.list-header input {
+  width: 270px;
+  padding: 13px 16px;
+  border: 1px solid #e3e7f0;
+  border-radius: 10px;
+  outline: none;
+  background: #fafbfe;
+  color: #172033;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.list-header input::placeholder {
+  color: #a0a7b6;
+}
+
+.list-header input:hover {
+  border-color: #c9c5ff;
+  background: #ffffff;
+}
+
+.list-header input:focus {
+  border-color: #6259e8;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(98, 89, 232, 0.11);
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #edf0f6;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  background: #f7f8fc;
+  color: #7b8498;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 17px 18px;
+  border-bottom: 1px solid #e9ecf4;
+}
+
+td {
+  padding: 19px 18px;
+  border-bottom: 1px solid #f0f2f7;
+  font-size: 13px;
+  color: #7b8498;
+  transition: background 0.2s ease;
+}
+
+tbody tr {
+  transition: background 0.2s ease;
+}
+
+tbody tr:hover td {
+  background: #fafaff;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.student-name {
+  color: #172033;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #e9f9f0;
+  color: #16834b;
+  padding: 7px 13px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.delete-button {
+  border: 1px solid #ffe3e3;
+  background: #fff5f5;
+  color: #dc4444;
+  padding: 8px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+
+.delete-button:hover {
+  background: #dc4444;
+  color: #ffffff;
+  border-color: #dc4444;
+  transform: translateY(-1px);
+}
+
+.delete-button:focus-visible {
+  outline: 3px solid rgba(220, 68, 68, 0.2);
+  outline-offset: 3px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 45px 20px;
+  color: #8991a3;
+  font-size: 14px;
+}
+
+@media (max-width: 750px) {
+  .list-section {
+    padding: 22px;
+  }
+
+  .list-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .list-header input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .list-section {
+    padding: 17px;
+    border-radius: 14px;
+  }
+
+  .list-header h3 {
+    font-size: 17px;
+  }
+
+  th,
+  td {
+    padding: 15px 13px;
+  }
+}
+
+
+/* Accessibility utility: visually hidden but readable by screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
